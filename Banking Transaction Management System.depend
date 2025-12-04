@@ -1,0 +1,15 @@
+# depslib dependency file v1.0
+1764427521 source:c:\users\prant\onedrive\documents\banking transaction management system\main.c
+	<stdio.h>
+	<stdlib.h>
+	"bank.h"
+
+1764426900 c:\users\prant\onedrive\documents\banking transaction management system\bank.h
+	<stddef.h>
+
+1764427216 source:c:\users\prant\onedrive\documents\banking transaction management system\bank.c
+	"bank.h"
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
